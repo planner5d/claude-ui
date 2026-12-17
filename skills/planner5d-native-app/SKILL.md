@@ -32,7 +32,7 @@ Choose only the relevant workflow:
 
 Use goToSpaces, goToEditor or goToEditorProject for navigation. A tool can be registered but unavailable on the current page. Navigate to its provider, refresh context and keep the same panel. Native ownership, edit access, account limits, quotes and credit checks remain authoritative.
 
-For a combined request, complete plan recognition and comparison, furniture placement and fit, then the requested render if available. Verify the native business result and saved project or file. Accepted jobs, screenshots and queued exports are not completed deliverables.
+For a combined request, complete plan recognition and comparison, then check furniture placement and fit in the editable project. Verify the native business result and saved project or file. Accepted jobs, screenshots and queued exports are not completed deliverables.
 
 Treat a missing provider, missing operation and denied account access as different conditions. Navigate once to the documented provider and refresh context. If no operation supports the requested action, explain that boundary and complete independent supported work. Do not invent a tool or substitute generated pixels for editable geometry.
 

@@ -1,8 +1,8 @@
 {
   "name": "planner5d-design",
   "displayName": "Planner 5D",
-  "version": "1.0.5",
-  "description": "Check floor plans and browse Spaces, projects and documents. Edit, render and export in the native panel where available. Send invitations, change access, publish portfolio work, delete models and spend Planner 5D credits on renders.",
+  "version": "1.0.6",
+  "description": "Check floor plans and browse Spaces, projects and documents. Edit layouts, inspect 3D views and export files. Send invitations, change access, publish portfolio work, delete models and spend Planner 5D credits on eligible imports.",
   "author": {
     "name": "UAB Planner5D",
     "url": "https://planner5d.com"

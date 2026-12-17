@@ -14,7 +14,9 @@ Claude can take these actions within your existing Planner 5D account permission
 - Change or revoke a collaborator’s access, and turn public access to a project or Space on or off.
 - Publish work to your Planner 5D portfolio and edit or delete portfolio entries.
 - Delete uploaded 3D models and project comments, and archive projects, Spaces, documents, moodboards and textures.
-- Spend Planner 5D credits on eligible operations, including render upgrades. Depending on the server version, AI image and video generation may also spend credits. You can also use the connector to check receipts and payment status.
+- Spend Planner 5D credits on eligible operations, including plan recognition in a specific Space. You can also use the connector to check receipts and payment status.
+
+The plugin works with editable floor plans and 3D projects. You can inspect the current editor view and browse or download existing media. It does not prepare or queue new renders, images, videos, or audio.
 
 ## Install and connect
 
@@ -49,7 +51,7 @@ documents. Your account permissions and allowances apply.
 
 Where the connector offers **Open Planner 5D**, the `planner5d-native-app` skill
 routes Claude to the native editor for project work, measured corrections,
-furniture imports, 3D previews, renders, documents, and exports. Use Planner’s
+furniture imports, 3D previews, saved media, documents, and exports. Use Planner’s
 file picker for local originals when Claude cannot provide attachment bytes.
 
 ## Repository contents

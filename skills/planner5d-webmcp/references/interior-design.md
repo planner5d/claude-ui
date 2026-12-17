@@ -1,7 +1,7 @@
 # Complete an interior design
 
 For a full interior brief, a usable furniture layout is an intermediate result. Complete
-the styling in the editable scene before final presentation renders and the client package.
+the styling in the editable scene before handing the project to the client.
 The same standard applies to each requested room, including kitchens and bathrooms.
 
 ## Select the scope
@@ -29,7 +29,7 @@ objects and relationships as well as color. Preserve an accepted layout while fi
 |---|---|
 | Composition and art direction | A readable focal point, supporting groups, proportions, material contrast and balanced low/mid/high elements. Empty walls or corners should feel intentional. |
 | Decor and everyday use | Window treatment, rugs/textiles, art/mirrors, curated shelves/tabletops, plants and practical accessories where the room and brief call for them. Keep useful work surfaces and circulation clear. |
-| Lighting and presentation | Appropriate ambient/task/accent layers, visible material depth and useful eye-level views. AI lighting effects do not install lights or accessories in the scene. |
+| Lighting and presentation | Appropriate ambient/task/accent layers, visible material depth and useful eye-level views. Check that the light fixtures are present in the project. |
 
 Room-specific examples are choices, not a shopping list: a bedroom may need bedside reading
 light and coordinated bedding; a study may need books and writing supplies; a bathroom may
@@ -62,9 +62,9 @@ executable correction remains. Avoid reviewing unchanged, already adequate areas
 Judge scene completeness, aesthetics, reference fidelity, usability and persistence separately.
 Useful evidence includes a whole-room view, a complementary interior/detail view, native IDs,
 supported placements and save/reopen evidence when required. Images alone cannot prove save.
-An AI render must not supply missing scene decor and be passed off as the editable result.
+Confirm that visible decor belongs to the editable project.
 
-Prepare final renders, schedules and presentation exports after this scene review. Draft
+Prepare schedules and presentation exports after this scene review. Draft
 plans or earlier client checkpoints may still be appropriate when requested. Keep unresolved
 requirements visible if an asset, tool, permission or real budget blocks completion; report a
 partial result rather than promoting a bare layout to a finished interior. A render-only task

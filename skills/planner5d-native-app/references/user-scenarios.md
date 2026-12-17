@@ -7,7 +7,7 @@ This inventory adapts “Planner 5D Web — Features for Partners”, read on 20
 | Upload a plan image, PDF or CAD | `planner5d-floorplan-recheck`; `spacesRecognizePlan` or `editorRecognizePlan` | Original job, editable returned project, room/opening measurements, save/reopen. For multiple pages verify page-to-floor assignment; do not assume one page creates every floor. |
 | Explore interior design ideas | `planner5d-webmcp` | Compare layout and finish options in the editable project. Verify changes in the saved scene. |
 | Import furniture from a 3D file or photo | `planner5d-model-import`; `startUserModelImport` | Finished owned model, correct configuration, native placement and measured fit. File import and photo conversion are different source types. |
-| Obtain a 4K render | Inspect existing `listProjectRenders` and check for an available 4K rendering tool | Check the quote before submission and verify the completed image dimensions. |
+| Find a saved 4K render | Inspect existing `listProjectRenders` results | Verify the saved image dimensions and project identity before sharing it. |
 | Create or edit a 2D/3D layout | `planner5d-webmcp` | Native room geometry, openings, floor identity, useful views and saved/reopened project. |
 | Start with Smart Wizard | `spacesStartProjectRoomWizard` or `welcomeStartProjectWizard` opens the ordinary flow | Opening a wizard does not complete its shape/style choices or generation. Use native scene construction for an editable plan when the requested outcome allows it; explain that method. |
 | Furnish from the catalog | `planner5d-webmcp`; `editorSearchCatalogQueries`, previews and `editorPlaceCatalogItems` | Real catalog IDs, appropriate dimensions, clear circulation, loaded 3D objects and persistence. |
@@ -26,6 +26,6 @@ This inventory adapts “Planner 5D Web — Features for Partners”, read on 20
 
 ## Carry a combined brief to completion
 
-Example: “Use this plan, show my sofa in it and prepare drawings for a contractor.” Verify the source plan first. Import or reuse the actual owned sofa. Configure measured dimensions, place it and check clearance. Finish only the requested design scope. Reopen the saved project. Compose and inspect the source camera before paid rendering. Export the requested drawing and verify the delivered file. Keep every unfinished requested output visible; success in one stage does not close the other stages.
+Example: “Use this plan, show my sofa in it and prepare drawings for a contractor.” Verify the source plan first. Import or reuse the actual owned sofa. Configure measured dimensions, place it and check clearance. Finish only the requested design scope. Reopen the saved project. Check the sofa in the 3D view. Export the requested drawing and verify the delivered file. Keep every unfinished requested output visible; success in one stage does not close the other stages.
 
 For incomplete input, ask only for information that changes the action: the source file, selected project, a measured span, target furniture or requested recipient/access. Continue useful work that does not depend on the answer. Never invent attachment URLs, account rights, native IDs, measurements or contractor rates.

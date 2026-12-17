@@ -1,6 +1,6 @@
 ---
 name: planner5d-project-delivery
-description: Organize Planner 5D Spaces, find and read project documents, prepare measured specifications or estimate drafts, share authorized projects and deliver PDF, CAD or project exports. Use when the outcome is an accessible project package or file, including contractor handoff. Geometry creation and AI image generation use their focused design skills.
+description: Organize Planner 5D Spaces, find and read project documents, prepare measured specifications or estimate drafts, share authorized projects and deliver PDF, CAD or project exports. Use when the outcome is an accessible project package or file, including contractor handoff. Use the design skill for editable geometry.
 ---
 
 # Planner 5D project delivery

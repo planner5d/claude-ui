@@ -18,4 +18,4 @@ Use this for source-plan recognition or a measured fidelity audit. Reuse the sel
 4. Use [measurement ledger](references/measurement-ledger.md) and [geometry correction](references/geometry-correction.md) for changes. Verify rooms, spans, openings and connections; preserve valid existing work.
 5. Save and reopen. Return the editable project and measured differences. A ready recognition job alone does not prove fidelity.
 
-For imported furniture or a final visual, continue with `planner5d-model-import` and `planner5d-ai-render` after the plan is verified.
+For imported furniture or a final visual, verify the plan first, then use `planner5d-model-import` for furniture and check the available rendering tools.

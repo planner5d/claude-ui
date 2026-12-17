@@ -6,4 +6,4 @@ Record the requested change, current finish and chosen native material/texture I
 
 For custom textures, use the native advertised upload limit and format. Refresh user textures in the editor when needed. Confirm the uploaded native ID before assigning it. Check image scale, repeats, orientation and grain in the actual 3D view. A color change does not prove a texture upload or correct physical material.
 
-Compare native before/after views under a consistent camera. Verify transparent glass, mirrors, dark finishes and texture scale. Reopen the saved project. For render-only appearance variants use `planner5d-ai-studio` or `planner5d-ai-render` and label them as image changes unless native materials were also changed.
+Compare native before/after views under a consistent camera. Verify transparent glass, mirrors, dark finishes and texture scale. Reopen the saved project. Label render-only variants as image changes unless native materials were also changed.

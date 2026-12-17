@@ -64,7 +64,7 @@ Useful evidence includes a whole-room view, a complementary interior/detail view
 supported placements and save/reopen evidence when required. Images alone cannot prove save.
 An AI render must not supply missing scene decor and be passed off as the editable result.
 
-Prepare final AI renders, schedules and presentation exports after this scene review. Draft
+Prepare final renders, schedules and presentation exports after this scene review. Draft
 plans or earlier client checkpoints may still be appropriate when requested. Keep unresolved
 requirements visible if an asset, tool, permission or real budget blocks completion; report a
 partial result rather than promoting a bare layout to a finished interior. A render-only task

@@ -1,6 +1,6 @@
 ---
 name: planner5d-native-app
-description: Use the Planner 5D app for native projects, Spaces, design, recognition, furnishing, model imports, furniture fit, AI Studio images/videos, specifications, quotes, project documents and exports. Route a task to its native workspace and tools before editing.
+description: Use the Planner 5D app for native projects, Spaces, design, recognition, furnishing, model imports, furniture fit, specifications, quotes, project documents and exports. Route a task to its native workspace and tools before editing.
 ---
 
 # Planner 5D native app
@@ -27,14 +27,12 @@ Choose only the relevant workflow:
 - Editable design, rooms, furnishing, kitchens and measured clearance: `planner5d-webmcp`.
 - The person's furniture/model, scale and fit: `planner5d-model-import`.
 - Image/PDF/CAD recognition and source fidelity: `planner5d-floorplan-recheck`.
-- Composed native scene to AI image: `planner5d-ai-render`.
-- Images, videos, room-photo concepts, reference edits and visual comparisons: `planner5d-ai-studio`.
 - Spaces, documents, specifications, estimates, collaboration and PDF/CAD delivery: `planner5d-project-delivery`.
 - For a broad product request or an unfamiliar feature, read [user scenarios and capability boundaries](references/user-scenarios.md). Load only its relevant workflow references.
 
 Use goToSpaces, goToEditor or goToEditorProject for navigation. A tool can be registered but unavailable on the current page. Navigate to its provider, refresh context and keep the same panel. Native ownership, edit access, account limits, quotes and credit checks remain authoritative.
 
-For a combined request, complete plan recognition and comparison, furniture placement and fit, then the requested AI render. Verify the native business result and saved project or file. Accepted jobs, screenshots and queued exports are not completed deliverables.
+For a combined request, complete plan recognition and comparison, furniture placement and fit, then the requested render if available. Verify the native business result and saved project or file. Accepted jobs, screenshots and queued exports are not completed deliverables.
 
 Treat a missing provider, missing operation and denied account access as different conditions. Navigate once to the documented provider and refresh context. If no operation supports the requested action, explain that boundary and complete independent supported work. Do not invent a tool or substitute generated pixels for editable geometry.
 

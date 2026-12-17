@@ -1,6 +1,6 @@
 ---
 name: planner5d-webmcp
-description: Build, furnish, edit, or assess native Planner5D homes from briefs, measurements, floor plans, furniture/model sources or interior/exterior reference pictures. Use for room and house design, furniture fit, showing the user's furniture in their interior, plan-to-AI-render workflows, and verified project handoff through the Planner 5D app or browser WebMCP. Keep observed, measured and proposed details distinct.
+description: Build, furnish, edit, or assess native Planner5D homes from briefs, measurements, floor plans, furniture/model sources or interior/exterior reference pictures. Use for room and house design, furniture fit, showing the user's furniture in their interior, plan-to-render workflows, and verified project handoff through the Planner 5D app or browser WebMCP. Keep observed, measured and proposed details distinct.
 metadata:
   version: "0.2.5"
 ---
@@ -18,4 +18,4 @@ Use the selected Planner panel and the direct published tools described in `plan
 4. Use [fit evidence](references/fit-evidence.md) for dimensions, loaded bounds and clearance. Use [picture reconstruction](references/picture-reconstruction.md) for interior or exterior references. Keep observed, measured and proposed details distinct.
 5. Inspect the result, save through normal native behavior, reopen the project and confirm the requested layout. A preview or AI image does not replace a saved editable project.
 
-Load only the relevant reference and operation schemas. Preserve undo, partial receipts and uncertain-operation recovery. Use `planner5d-ai-render` when a final scene-based image is requested.
+Load only the relevant reference and operation schemas. Preserve undo, partial receipts and uncertain-operation recovery. For a final scene image, check which rendering workflows the host provides.

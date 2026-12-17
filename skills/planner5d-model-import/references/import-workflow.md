@@ -1,6 +1,6 @@
 # Planner 5D model import and furniture fit
 
-Use the person's actual product or owned model. Preserve its identity and real dimensions while producing the requested editable layout, measured fit assessment or scene-based AI render.
+Use the person's actual product or owned model. Preserve its identity and real dimensions while producing the requested editable layout, measured fit assessment or scene-based render.
 
 ## Choose the outcome and source
 
@@ -44,13 +44,13 @@ For clearances and evidence coverage read [furniture fit evidence](fit-evidence.
 
 ## Show the furniture in the person's interior
 
-For “how will this furniture look here?”, finish the native placement and requested finishes, then use `planner5d-ai-render` on that scene when available; otherwise follow `editorPrepareAIRender`, `editorGenerateAIRender` and `editorGetAIRenderStatus`. Compose and inspect a free source preview with the imported model loaded before preparing the quote. Render within the authorized budget and recover the same generation after uncertainty. Return the actual completed image together with the editable project; a technical preview is not an AI render. Compare the result with the source scene and product reference, noting visible differences rather than promising exact product reproduction from AI-generated geometry.
+For “how will this furniture look here?”, finish the native placement and requested finishes. Inspect a free source preview with the imported model loaded. For a requested render, use the available rendering workflow, confirm the quote and recover the same job after uncertainty. Return the completed image and editable project. Compare the result with the source scene and product reference, noting visible differences.
 
 Common complete workflows are:
 
 - Product photo/link/model + measured room → owned model → native placement → fit verdict and limiting clearance.
-- Product source + existing interior → native placement/materials → reviewed source camera → AI render.
-- PDF/plan image + furnishing brief → recognized and checked native plan → imported or catalog furniture as requested → AI render.
+- Product source + existing interior → native placement/materials → reviewed source camera → requested render, where available.
+- PDF/plan image + furnishing brief → recognized and checked native plan → imported or catalog furniture as requested → requested render, where available.
 - Replace an existing item → inspect its identity and neighbors → place/verify the replacement → remove only the verified obsolete object using the exact-selection gate.
 - Compare furniture or finish variants → reuse the owned model and verified room geometry, retain each option's dimensions, and keep the camera consistent for requested renders. Do not change both geometry and appearance without distinguishing those choices.
 

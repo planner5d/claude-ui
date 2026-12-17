@@ -1,11 +1,11 @@
 # Planner 5D model import and furniture fit
 
-Use the person's actual product or owned model. Preserve its identity and real dimensions while producing the requested editable layout or measured fit assessment.
+Use the person's actual product or owned model. Preserve its identity and real dimensions while producing the requested editable layout, measured fit assessment or render.
 
 ## Choose the outcome and source
 
 - For an already imported item, inspect `listUserModels` and reuse its owned hash. A similar catalog sofa is not the person's sofa. Use a catalog alternative or simplified proxy only when that matches the request or the person accepts the approximation.
-- A question with enough supplied measurements may need only a preliminary fit calculation. Keep a read-only assessment free of import or placement changes.
+- A question with enough supplied measurements may need only a preliminary fit calculation. Do not require AI model generation for arithmetic or import/place objects in an explicitly read-only assessment.
 - Furniture/product photos are object sources. Room photos guide interior reconstruction; floor-plan PDFs/images guide recognition and measured room geometry. Select the route from the requested outcome, not the file extension or the presence of furniture in a picture. An imported 3D mesh is an asset, not an editable native room plan.
 
 Reuse the selected app panel. Read `get_planner5d_context` for the current document and available tools. Call each published operation directly with panel_id, document_id and operation_id. Native requestId recovers a background job; operation_id identifies one exact outer call.
@@ -44,14 +44,15 @@ For clearances and evidence coverage read [furniture fit evidence](fit-evidence.
 
 ## Show the furniture in the person's interior
 
-For “how will this furniture look here?”, check the native placement and finishes with `editorGetScenePreview`. Compare the 3D view with the product reference, note visible differences and return the verified editable project.
+For “how will this furniture look here?”, finish the native placement and requested finishes. For a requested conventional render, check existing tasks with `account_listProjectRenders` when available. Compose and inspect a free source preview with the imported model loaded before requesting approval for any charge. After an uncertain result, check the original task before retrying. Return the actual completed image together with the editable project; distinguish a preview from a completed render. Compare the result with the source scene and product reference, noting visible differences rather than promising exact product reproduction from AI-generated geometry.
+
 
 Common complete workflows are:
 
 - Product photo/link/model + measured room → owned model → native placement → fit verdict and limiting clearance.
-- Product source + existing interior → native placement/materials → inspect the native 3D view.
-- PDF/plan image + furnishing brief → recognized and checked native plan → imported or catalog furniture as requested → verify the saved layout.
+- Product source + existing interior → native placement/materials → reviewed source camera → approved render task.
+- PDF/plan image + furnishing brief → recognized and checked native plan → imported or catalog furniture as requested → approved render task.
 - Replace an existing item → inspect its identity and neighbors → place/verify the replacement → remove only the verified obsolete object using the exact-selection gate.
-- Compare furniture or finish variants → reuse the owned model and verified room geometry, retain each option's dimensions, and keep the camera consistent across editor views. Do not change both geometry and appearance without distinguishing those choices.
+- Compare furniture or finish variants → reuse the owned model and verified room geometry, retain each option's dimensions, and keep the camera consistent for requested renders. Do not change both geometry and appearance without distinguishing those choices.
 
-Verify normal autosave; for a requested persistence/E2E check use a fresh load and compare the imported model reference, dimensions and placement. Return the source/owned-model identity, project link, requested fit assessment and concrete unresolved checks. Distinguish import readiness, native scene correctness, saved persistence and visual fidelity.
+Verify normal autosave; for a requested persistence/E2E check use a fresh load and compare the imported model reference, dimensions and placement. Return the source/owned-model identity, project link, requested fit/render outcome and concrete unresolved checks. Distinguish import readiness, native scene correctness, saved persistence and AI-image fidelity.

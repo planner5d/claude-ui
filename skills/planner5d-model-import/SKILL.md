@@ -14,6 +14,7 @@ Use the person's actual product photo, product link or 3D file. Reuse the select
 2. Use `prepareUserModelUpload` for large files, then `startUserModelImport` with the native source and stable requestId. For photo/link imports use the user's supplied source. Recover with `getUserModelImportStatus`, including after reload; do not repeat uncertain admission.
 3. Use `inspectUserModel` for configuration. Require finished/submitted state before `editorPlaceCatalogItems` with `user_model/<hash>`.
 4. Verify real dimensions, scale, loaded geometry and clearance using [fit evidence](references/fit-evidence.md). Missing measurements remain unknown. State a conditional fit when evidence is incomplete.
-5. Save and reopen to verify placement. For “how does it look in my interior?”, inspect the placed furniture in the native 3D view and return the editable project.
+5. Save and reopen to verify placement. For “how does it look in my interior?”, finish the requested native scene and inspect the native 3D view. Return the completed image and editable project when both are requested.
+
 
 A model upload is not a completed import. An imported model is not proof of fit. Native permissions, account limits and quotes remain authoritative.

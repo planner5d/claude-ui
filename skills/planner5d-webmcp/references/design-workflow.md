@@ -64,4 +64,4 @@ Use normal autosave. `persistence.state=idle` with `serverAcknowledgement=not_ch
 
 Return the project link (using the native result URL or the connected Planner origin with the verified project hash), requested outcome, measured checks, and concrete unresolved issues. Keep credential-bearing URLs and signed access tokens out of reports. Skills cannot repair a renderer or native command defect; retain a minimal reproduction when one blocks the requested result.
 
-For a furniture comparison, inspect the placed product in the native 3D view and return the verified editable project. Keep measured fit and visual similarity separate.
+If the brief asks how furniture looks in this interior or asks for a render after plan import, continue from the verified furnished scene using the native preview or an approved conventional render task. Use the same project and imported product, inspect the composed source view, and return the editable project with any requested completed render. Report missing tasks explicitly. Keep measured fit and image fidelity as separate outcomes.

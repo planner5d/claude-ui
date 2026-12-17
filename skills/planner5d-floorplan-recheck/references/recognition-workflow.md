@@ -14,7 +14,7 @@ Inspect the source. Record page/floor, scale, labeled lengths and their **basis*
 
 Use all assigned sources and the user's requested contents: an item omitted from one plan view may be supported by another photo or by the furnishing brief. `Ns` can also be a roof, stair or other architectural catalog component. Do not delete every `Ns` merely because the plan drawing is unfurnished.
 
-Set tolerance from user requirements and source precision; a label rounded to 0.1 m is not centimeter-exact. Keep a compact ledger: source reference, expected value/basis, object IDs, observed value/method/basis, units and tolerance. Use the [ledger reference and worked example](measurement-ledger.md) for complex comparisons; do not reread an already-loaded entrypoint.
+Set tolerance from user requirements and source precision; a label rounded to 0.1 m is not centimeter-exact. Keep a compact ledger: source reference, expected value/basis, object IDs, observed value/method/basis, units and tolerance. Use the [ledger reference and optional arithmetic helper](measurement-ledger.md) for complex comparisons; do not reread an already-loaded entrypoint.
 
 Start with `editorGetContext({})`: bind the project hash, floor, permissions and revision. Omit `includeCamera` in 2D. Load the specific published inspection and recognition tools through host Tool Search when available. Follow live schemas, without guessed tools or private-state fallbacks.
 
@@ -48,4 +48,4 @@ Run scoped `editorValidateScene`; retain inherited warnings when geometry otherw
 
 Return the project link (using the native result URL or the connected Planner origin with the verified project hash), source-versus-actual measurements with basis/tolerance, corrections, inventory counts, preservation checks and blockers. Normal autosave suffices for routine edits; idle is not a server receipt. Reload for requested persistence tests. Test Undo/Redo when geometry/history recovery needs it, checking neighbors and attachments. Keep credentials and signed access tokens out of links/results.
 
-For plan import followed by furnishing, continue from this verified native project. Use `planner5d-webmcp` for room design and `planner5d-model-import` for specific real furniture. Verify the furnished project after reopening it.
+For plan import followed by furnishing or a render, continue from this verified native project: use `planner5d-webmcp` for the requested room design, `planner5d-model-import` for specific real furniture, then check for an existing render task and confirm any charge before submission. Return the requested final image and editable project; recognition alone does not finish that combined brief.

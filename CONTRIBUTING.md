@@ -18,7 +18,7 @@ security vulnerabilities privately through support rather than a public issue.
 
 ## Propose a change
 
-1. Create a branch from `main` and keep the change focused. Discuss substantial
+1. Create a branch from `master` and keep the change focused. Discuss substantial
    workflow or permission changes in an issue first.
 2. Keep the manifest description and README consistent with the tools the hosted
    connector actually exposes. Update the owning documentation when behavior changes.
@@ -44,7 +44,7 @@ copyright or patent permissions granted by Apache-2.0.
 ## Validate locally
 
 Use Node.js 24 and the same Claude Code version as
-[GitHub Actions](.github/workflows/validate-plugin.yml):
+[GitHub Actions](https://github.com/planner5d/claude-ui/blob/master/.github/workflows/validate-plugin.yml):
 
 ```sh
 npm install --global @anthropic-ai/claude-code@2.1.322
